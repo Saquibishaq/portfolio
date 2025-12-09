@@ -1,0 +1,55 @@
+node_modules/
+dist/
+.env
+.DS_Store
+.vscode/
+coverage/
+npm-debug.log*
+yarn-error.log*
+.idea/
+*.log
+*.swp
+*.swo  
+*.bak
+*.tmp
+*.old
+*.orig
+*.rej
+*.class
+*.jar
+
+# MacOS specific
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux specific
+*~
+.nfs*
+
+
+# IDEs and Editors
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.idea/
+*.vscode/
+
+# Build directories
+build/
+out/
+bin/
+obj/
+target/
+
+# Logs and reports
