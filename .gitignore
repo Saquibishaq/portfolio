@@ -51,3 +51,4 @@ out/
 bin/
 obj/
 target/
+node_modules/
